@@ -1,0 +1,12 @@
+com\test\controller\ProductController.class
+com\test\dao\ProductDao.class
+com\test\model\User.class
+com\test\service\ProductServiceImpl.class
+com\test\dao\LoginDao.class
+com\test\model\Product.class
+com\test\controller\LoginController.class
+com\test\service\LoginService.class
+com\test\service\ProductService.class
+com\test\dao\LoginDaoImpl.class
+com\test\dao\ProductDaoImpl.class
+com\test\service\LoginServiceImpl.class
